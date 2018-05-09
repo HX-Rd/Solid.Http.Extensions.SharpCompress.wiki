@@ -24,7 +24,7 @@ In this example we are going to call nuget.org. The nuget packages are zip files
                         }
                     )
                 );
-                services.AddMvc();
+            services.AddMvc();
         }
 
         public void Configure(IApplicationBuilder app, IHostingEnvironment env)
