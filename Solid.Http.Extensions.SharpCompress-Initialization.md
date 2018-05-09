@@ -29,7 +29,8 @@ public class Startup
                     mimeTypes: new List<string>()
                     {
                         "application/octet-stream"
-                    }
+                    },
+                    useDefaultMimeTypes: false
                 )
             );
     }
@@ -64,7 +65,8 @@ public class Startup
                     mimeTypes: new List<string>()
                     {
                         "application/octet-stream"
-                    }
+                    },
+                    useDefaultMimeTypes: false
                 )
             );
     }
