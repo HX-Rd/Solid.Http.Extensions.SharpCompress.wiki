@@ -1,2 +1,2 @@
 This is an extension for [Solid.Http](https://github.com/SOLIDSoftworks/Solid.Http) that integrates [SharpCompress](https://github.com/adamhathcock/sharpcompress).   
-See [this](Solid.Http.Extensions.SharpCompress-Initialization) for initialization and [this](Solid.Http.Extensions.SharpCompress-Usage) for usage
+See [initialization](Solid.Http.Extensions.SharpCompress-Initialization) and [usage](Solid.Http.Extensions.SharpCompress-Usage)
