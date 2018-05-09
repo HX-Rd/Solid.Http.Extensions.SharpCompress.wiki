@@ -30,7 +30,8 @@ public class Startup
                     {
                         "application/octet-stream"
                     },
-                    useDefaultMimeTypes: false
+                    useDefaultMimeTypes: false,
+                    tarArchivesAreGziped: false
                 )
             );
     }
@@ -66,7 +67,8 @@ public class Startup
                     {
                         "application/octet-stream"
                     },
-                    useDefaultMimeTypes: false
+                    useDefaultMimeTypes: false,
+                    tarArchivesAreGziped: false
                 )
             );
     }
