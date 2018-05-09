@@ -1,6 +1,13 @@
 ## Initialization
 Solid.Http.Extensions.Zip is designed to work with Solid.Http and Solid.Http.Core.
-
+The default mimetypes are
+```csharp
+"application/zip",
+"application/x-rar-compressed",
+"application/x-tar",
+"application/x-7z-compressed"
+```
+and will be installed by default, you can how ever chose not to have the installed inject your own. The `useDefaultMimeTypes` flag in the `SharpCompressOptions` changes this behavior. If `useDefaultMimeTypes` is set to true and the mimeTypes list is provided, these mimetypes are additional mimetypes to the default ones. 
 ### With Solid.Http.Core
 ```csharp
 public class Startup
