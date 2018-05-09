@@ -1,5 +1,9 @@
 ## Initialization
 Solid.Http.Extensions.Zip is designed to work with Solid.Http and Solid.Http.Core.
+
+### SharpCompressOptions
+  * `ReaderOptions`
+    This is the `SharpCompress.Readers.ReaderOptions` and will be used when the archives are constructed
 The default mimetypes are
 ```csharp
 "application/zip",
