@@ -4,6 +4,10 @@ Solid.Http.Extensions.Zip is designed to work with Solid.Http and Solid.Http.Cor
 ### SharpCompressOptions
   * `ReaderOptions`
     This is the `SharpCompress.Readers.ReaderOptions` and will be used when the archives are constructed
+  * `TarArchivesAreGziped`
+    It's so common that when we are working with tars, we have a compressed tar, tar.gz. So the default is that if the requested archive is a `TarAchive` it's assumed that it is a tar.gz. However you can change this default behavior when working with plain tar by setting this property to `false`
+  * `useDefaultMimeTypes`
+    See `MimeTypes` here below for the default mimetype list. If this is set to false, there are no default mimetypes. If this is property is set to false, make sure to include at least one mimetype in the `MimeType` list or you will get an error.  
   * `MimeTypes`
     The mimetypes that are associated with the extension. If the mimetypes are encountered, the extension will try to create the requested Archive. There are some default mimetypes that are provided by default. These are 
 ```csharp
