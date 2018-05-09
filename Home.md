@@ -1,1 +1,1 @@
-Welcome to the Solid.Http.Extensions.SharpCompress wiki!
+This is an extension for [Solid.Http](https://github.com/SOLIDSoftworks/Solid.Http) that integrates [SharpCompress](https://github.com/adamhathcock/sharpcompress). 
