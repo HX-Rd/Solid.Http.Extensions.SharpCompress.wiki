@@ -47,12 +47,12 @@ public class NuspecController : Controller
         _client = factory.CreateWithBaseAddress("https://www.nuget.org");
     }
     [HttpGet]
-    public async Task GetAsync()
+    public async Task GetAsync(string packageName, string versionNumber)
     {
         var arch = await _client
-            .GetAsync("api/v2/package/Solid.Http/1.0.32")
+            .GetAsync($"api/v2/package/{packageName}/{versionNumber}")
             .As<ZipArchive>();
-        using (var estream = arch.Entries.Single(e => e.Key == "Solid.Http.nuspec").OpenEntryStream())
+        using (var estream = arch.Entries.Single(e => e.Key == $"{packageName}.nuspec").OpenEntryStream())
         using (var reader = new StreamReader(estream))
         {
             var nuspecContent = reader.ReadToEnd();
