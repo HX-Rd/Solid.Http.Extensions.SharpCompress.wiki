@@ -24,6 +24,7 @@ In this example we are going to call nuget.org. The nuget packages are zip files
                         }
                     )
                 );
+                services.AddMvc();
         }
 
         public void Configure(IApplicationBuilder app, IHostingEnvironment env)
@@ -49,7 +50,7 @@ public class NuspecController : Controller
     public async Task GetAsync()
     {
         string nuspecContent;
-        var arch = await client
+        var arch = await _client
             .GetAsync("api/v2/package/Solid.Http/1.0.32")
             .As<ZipArchive>();
         using (var estream = arch.Entries.Single(e => e.Key == "Solid.Http.nuspec").OpenEntryStream())
@@ -57,8 +58,7 @@ public class NuspecController : Controller
         {
             nuspecContent = reader.ReadToEnd();
         }
-            
-        return Ok<string>(nuspecContent);
+        return Ok(nuspecContent);
     }
 }
 ```
