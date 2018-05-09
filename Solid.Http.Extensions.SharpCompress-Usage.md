@@ -49,16 +49,15 @@ public class NuspecController : Controller
     [HttpGet]
     public async Task GetAsync()
     {
-        string nuspecContent;
         var arch = await _client
             .GetAsync("api/v2/package/Solid.Http/1.0.32")
             .As<ZipArchive>();
         using (var estream = arch.Entries.Single(e => e.Key == "Solid.Http.nuspec").OpenEntryStream())
         using (var reader = new StreamReader(estream))
         {
-            nuspecContent = reader.ReadToEnd();
+            var nuspecContent = reader.ReadToEnd();
+            return Content(nuspecContent, "application/xml");
         }
-        return Ok(nuspecContent);
     }
 }
 ```
