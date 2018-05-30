@@ -42,7 +42,7 @@ Now lets call the nuget endpoint, get a ZipArchive and read the nuspec file
 public class NuspecController : Controller
 {
     private SolidHttpClient _client;
-    public ValuesController(ISolidHttpClientFactory factory)
+    public NuspecController(ISolidHttpClientFactory factory)
     {
         _client = factory.CreateWithBaseAddress("https://www.nuget.org");
     }
