@@ -1,5 +1,5 @@
 ## Initialization
-Solid.Http.Extensions.Zip is designed to work with Solid.Http and Solid.Http.Core.
+Solid.Http.Extensions.SharpCompress is designed to work with Solid.Http and Solid.Http.Core.
 
 ### SharpCompressOptions
   * `ReaderOptions`
