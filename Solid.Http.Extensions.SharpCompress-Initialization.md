@@ -1,5 +1,5 @@
 ## Initialization
-Solid.Http.Extensions.SharpCompress is designed to work with Solid.Http and Solid.Http.Core.
+HXRd.Solid.Http.Extensions.SharpCompress is designed to work with Solid.Http and Solid.Http.Core.
 
 ### SharpCompressOptions
   * `ReaderOptions`
